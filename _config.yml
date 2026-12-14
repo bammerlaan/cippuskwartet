@@ -8,7 +8,7 @@ google_analytics:
 share: false # Turn on twitter and facebook share buttons
 email: "bas@bammerlaan.nl"
 timezone: "Europe/Amsterdam"
-repository: steelbas/cippuskwartet.github.io
+repository: bammerlaan/cippuskwartet.github.io
 
 plugins:
   - jekyll-sitemap
