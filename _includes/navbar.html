@@ -1,4 +1,4 @@
-<nav class="z-max dt w-100 border-box ph0 ph4-m ph5-l bg-black-30" aria-label="Main Navigation">
+<nav class="z-max dt w-100 border-box ph0 ph4-m ph5-l bg-black-80" aria-label="Main Navigation">
   <div class="dtc v-mid w-90-l w-80 tr">
     <ul class="ph0">
 
@@ -24,9 +24,11 @@
         <a href="https://makertube.net/c/cippuskwartet" class="navbar-link link white hover-cippus-marigold" style="font-variant: small-caps;">media</a>
       </li>
 
+      {% comment %}
       <li class="link f5 f5-l dib mr2 mr4-m mr4-l">
         <a href="/{{page.lang}}/concertagenda" class="navbar-link link white hover-cippus-marigold" style="font-variant: small-caps;">{{ site.data.translations['agendaNav'][page.lang] }}</a>
       </li>
+      {% endcomment %}
 
       <li class="navbar-link f5 f5-l dib mr2 mr4-m mr4-l">
         <a href="https://bammerlaan.nl/nl/contact/" class="link white hover-cippus-marigold navbar-link" style="font-variant: small-caps;">{{ site.data.translations['contactNav'][page.lang] }}</a>
@@ -44,7 +46,7 @@
               {% assign posts=site.pages | where:"lang-ref", page.lang-ref | sort: 'lang' %}
             {% endif %}
             {% if posts.size > 1 %}
-            <ul class="dropdown__menu bg-black-30 tc" id="lang-dropdown">
+            <ul class="dropdown__menu bg-black-80 tc" id="lang-dropdown">
               {% for post in posts %}
               <li><a title="{{ site.data.translations['viewIn'][page.lang] }} {{ site.data.languages[post.lang].label }}"
                 class="{{post.lang}} no-underline white hover-cippus-marigold" style="font-variant: small-caps;" href="{{ site.base-url }}{{ post.url }}">{{

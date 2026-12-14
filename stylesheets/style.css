@@ -4,16 +4,26 @@
 :root {
   --bammerlaan-blauw: #00b3ffff;
   --bammerlaan-grijs: #515151;
-  --cippus-marigold: rgb(254,174,81);
-  --cippus-cerulean: rgb(152,178,209);
-  --cippus-rust: rgb(179,95,68);
-  --cippus-illuminating: rgb(243,223,77);
-  --cippus-greenash: rgb(159,219,173);
-  --cippus-ultimategray: rgb(150,153,155);
-  --cippus-buttercream: rgb(240,227,206);
-  --cippus-desertmist: rgb(224,181,137);
-  --cippus-willow: rgb(157,145,90);
-  --bg-cippus-buttercream-transparent: rgba(240,227,206, .9);
+  --cippus-marigold: rgb(254, 174, 81);
+  --cippus-cerulean: rgb(152, 178, 209);
+  --cippus-rust: rgb(179, 95, 68);
+  --cippus-illuminating: rgb(243, 223, 77);
+  --cippus-greenash: rgb(159, 219, 173);
+  --cippus-ultimategray: rgb(150, 153, 155);
+  --cippus-buttercream: rgb(240, 227, 206);
+  --cippus-desertmist: rgb(224, 181, 137);
+  --cippus-willow: rgb(157, 145, 90);
+  --bg-cippus-buttercream-transparent: rgba(240, 227, 206, 0.9);
+}
+
+/* Global link hover/focus matching navbar marigold behavior */
+a {
+  transition: color 0.15s ease-in-out;
+}
+
+a:hover,
+a:focus {
+  color: var(--cippus-marigold);
 }
 
 .bammerlaan-blauw {
@@ -54,7 +64,7 @@
   background: url(/images/tile-bg.svg) repeat;
 }
 .bg-intro-page {
-background:rgba(240,227,206, .9)
+  background: rgba(240, 227, 206, 0.9);
 }
 .bg-bammerlaan-blauw {
   background-color: var(--bammerlaan-blauw);
@@ -87,43 +97,57 @@ background:rgba(240,227,206, .9)
   background-color: var(--cippus-willow);
 }
 .bg-black {
-  background-color:rgba(0, 0, 0, 1)
+  background-color: rgba(0, 0, 0, 1);
 }
 .bg-white {
-  background-color:rgba(255, 255, 255, 1)
+  background-color: rgba(255, 255, 255, 1);
 }
 
-.hover-cippus-marigold:hover { color: var(--cippus-marigold); }
-.hover-cippus-marigold:focus { color: var(--cippus-marigold); }
-.hover-cippus-cerulean:hover { color: var(--cippus-cerulean); }
-.hover-cippus-cerulean:focus { color: var(--cippus-cerulean); }
-.hover-cippus-rust:hover { color: var(--cippus-rust); }
-.hover-cippus-rust:focus { color: var(--cippus-rust); }
-.hover-cippus-illuminating:hover { color: var(--cippus-illuminating); }
-.hover-cippus-illuminating:focus { color: var(--cippus-illuminating); }
-.hover-cippus-greenash:hover { color: var(--cippus-greenash); }
-.hover-cippus-greenash:focus { color: var(--cippus-greenash); }
-.hover-cippus-ultimategray:hover { color: var(--cippus-ultimategray); }
-.hover-cippus-ultimategray:focus { color: var(--cippus-ultimategray); }
-.hover-cippus-buttercream:hover { color: var(--cippus-buttercream); }
-.hover-cippus-buttercream:focus { color: var(--cippus-buttercream); }
-.hover-cippus-desertmist:hover { color: var(--cippus-desertmist); }
-.hover-cippus-desertmist:focus { color: var(--cippus-desertmist); }
-.hover-cippus-willow:hover { color: var(--cippus-willow); }
-.hover-cippus-willow:focus { color: var(--cippus-willow); }
+.hover-cippus-marigold:hover,
+.hover-cippus-marigold:focus {
+  color: var(--cippus-marigold);
+}
+.hover-cippus-cerulean:hover,
+.hover-cippus-cerulean:focus {
+  color: var(--cippus-cerulean);
+}
+.hover-cippus-rust:hover,
+.hover-cippus-rust:focus {
+  color: var(--cippus-rust);
+}
+.hover-cippus-illuminating:hover,
+.hover-cippus-illuminating:focus {
+  color: var(--cippus-illuminating);
+}
+.hover-cippus-greenash:hover,
+.hover-cippus-greenash:focus {
+  color: var(--cippus-greenash);
+}
+.hover-cippus-ultimategray:hover,
+.hover-cippus-ultimategray:focus {
+  color: var(--cippus-ultimategray);
+}
+.hover-cippus-buttercream:hover,
+.hover-cippus-buttercream:focus {
+  color: var(--cippus-buttercream);
+}
+.hover-cippus-desertmist:hover,
+.hover-cippus-desertmist:focus {
+  color: var(--cippus-desertmist);
+}
+.hover-cippus-willow:hover,
+.hover-cippus-willow:focus {
+  color: var(--cippus-willow);
+}
 
 .bg-cippus-buttercream-transparent {
   background-color: var(--bg-cippus-buttercream-transparent);
 }
-.hover-bg-bammerlaan-blauw:hover {
-  background-color: var(--bammerlaan-blauw);
-}
+.hover-bg-bammerlaan-blauw:hover,
 .hover-bg-bammerlaan-blauw:focus {
   background-color: var(--bammerlaan-blauw);
 }
-.hover-bg-bammerlaan-grijs:hover {
-  background-color: var(--bammerlaan-grijs);
-}
+.hover-bg-bammerlaan-grijs:hover,
 .hover-bg-bammerlaan-grijs:focus {
   background-color: var(--bammerlaan-grijs);
 }
@@ -131,9 +155,6 @@ background:rgba(240,227,206, .9)
 .top-50 {
   top: 50%;
 }
-/* .link:hover {
-  background: url(/images/line2.png) repeat-x left bottom;
-} */
 
 .pointers {
   pointer-events: auto;
@@ -143,10 +164,6 @@ background:rgba(240,227,206, .9)
 }
 
 /* Font styles. See https://www.hacksoft.io/blog/using-multiple-font-files-the-right-way */
-
-/* body {
-font-family: BloggerSansRegular, sans-serif;
-} */
 
 body {
   font-family: FiraSansRegular, sans-serif;
@@ -158,7 +175,7 @@ p {
   font-family: FiraSansRegular, sans-serif;
   font-weight: normal;
   font-style: normal;
-} 
+}
 
 caption {
   font-family: FiraSansRegular, sans-serif;
@@ -171,20 +188,17 @@ figcaption {
 }
 
 h1 {
-  color: ;
   font-family: FiraSansBold, sans-serif;
   font-weight: 100;
-  font-variant: small-caps;"
+  font-variant: small-caps;
 }
 
 h2 {
-  color: ;
   font-family: FiraSansMedium, sans-serif;
   font-weight: 200;
 }
 
 h3 {
-  color: ;
   font-family: FiraSansMedium, sans-serif;
   font-weight: 300;
 }
@@ -204,8 +218,6 @@ h6 {
   font-family: FiraSansLight, sans-serif;
   font-weight: 400;
 }
-
-
 
 table {
   border-collapse: collapse;
@@ -235,16 +247,13 @@ th {
 } /* Link-kleur */
 
 .markdown-body a:hover,
-a:focus,
-a:active {
-  text-decoration: underline;
-  color: var(--cippus-cerulean);
-  font-family: FiraSansMedium, sans-serif;
+.markdown-body a:focus {
+  color: var(--cippus-marigold);
 } /* Link-mouse-over */
 
 .markdown-body .highlighter-rouge {
   padding: 0.25rem 0.5rem;
-} /* Iets voor als ik ooit code met highlights wil tonen */
+}
 
 .markdown-body pre {
   margin: 0;
@@ -260,62 +269,27 @@ a:active {
   margin: 2em -4rem;
   border: 0;
   border-bottom: 1px dotted #ccc;
-} /* <hr> tags. */
+}
 .markdown-body blockquote {
-  /* background: var(--cippus-cerulean); */
   border-left: 0.2rem solid var(--cippus-ultimategray);
   padding-left: 3.8rem;
-} /* Opmaak blockquotes. Misschien oplossing voor contact-pagina? */
-
+}
 /* end Markdown styles */
 
-/*
- * Inspired partially from unreleased Tachyons v 5.0 opacity addons
-*/
-/* @media screen and (max-width: 30em) {
-  .o-100-vs,
-  div .o-100-vs,
-  .child-vs.o-100-vs {
-    opacity: 1;
-  }
-  .full-width-mobileview {
-    width: 100vw;
-    position: relative;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
-  } full-browser-width container: https://css-tricks.com/full-width-containers-limited-width-parents/ */
-/* } Zorgt dat in mobiele navbar de submenu's niet onzichtbaar zijn. */
-
 .noselect {
-  -webkit-touch-callout: none; /* iOS Safari */
-  -webkit-user-select: none; /* Safari */
-  -khtml-user-select: none; /* Konqueror HTML */
-  -moz-user-select: none; /* Firefox */
-  -ms-user-select: none; /* Internet Explorer/Edge */
-  user-select: none; /* Non-prefixed version, currently
-                                  supported by Chrome and Opera */
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
-/* Class to prevent selection, from https://stackoverflow.com/questions/826782/how-to-disable-text-selection-highlighting */
 
-.eindexamen
-{
+.eindexamen {
   white-space: pre;
 }
 
-/* Stuff from https://github.com/dwyl/dwyl-site/blob/c80801a9024e9733273a8316cc35924f2fe39583/redesign/css/dwyl.css*/
-
-
-
-
-
 /* from https://moderncss.dev/css-only-accessible-dropdown-navigation-menu/ */
-
-
-* {
-  /* box-sizing: border-box; */
-}
 
 /* Clear native browser button styles */
 .dropdown__title {
@@ -325,52 +299,26 @@ a:active {
 }
 
 nav {
-  /* background-color: rebeccapurple; */
-  /* padding: 0 1rem; */
   position: sticky;
   top: 0;
-  /* float: right; */
-  /* display: grid; */
-  /* place-items: center; */
 }
-nav > ul {
-  /* grid-auto-flow: column; */
-}
-nav > ul > li {
-  /* margin: 0 0.5rem; */
-}
-nav > ul > li a,
-nav > ul > li .dropdown__title {
-  /* text-decoration: none; */
-  /* text-align: center; */
-  /* display: inline-block; */
-  /* color: #fff; */
-  /* font-size: 1.125rem; */
-}
-nav > ul > li a:focus,
-nav > ul > li .dropdown__title:focus {
+nav > ul li a:focus,
+nav > ul li .dropdown__title:focus {
   outline: none;
 }
 nav > ul > li > a,
 nav > ul > li .dropdown__title {
-  /* padding: 1rem 0.5rem; */
-  /* border-top: 3px solid transparent; */
   transition: 280ms all 120ms ease-out;
 }
-nav > ul > li > a:hover, nav > ul > li > a:focus,
+nav > ul > li > a:hover,
+nav > ul > li > a:focus,
 nav > ul > li .dropdown__title:hover,
 nav > ul > li .dropdown__title:focus {
-  border-top-color: pink;
-  color: pink;
+  border-top-color: var(--cippus-marigold);
+  color: var(--cippus-marigold);
 }
 nav ul {
   list-style: none;
-  /* margin: 0; */
-  /* padding: 0; */
-  /* display: grid; */
-}
-nav ul li {
-  /* padding: 0; */
 }
 
 .dropdown {
@@ -398,23 +346,12 @@ nav ul li {
   visibility: hidden;
   opacity: 0;
   padding: 0.5em 0;
-  /* background-color: #fff; */
-  /* border-radius: 4px; */
   box-shadow: 0 0.15em 0.25em rgba(0, 0, 0, 1);
 }
 .dropdown .dropdown__menu a {
-  /* color: #47246b; */
   display: block;
   padding: 0.5em;
   opacity: 0;
-  /* transition: 280ms all 120ms ease-out; */
-}
-.dropdown .dropdown__menu a:hover {
-  /* background-color: rgba(102, 51, 153, 1); */
-}
-.dropdown .dropdown__menu a:focus {
-  outline: none;
-  /* background-color: rgba(102, 51, 153, 1); */
 }
 .dropdown:after {
   content: "";
@@ -428,60 +365,39 @@ nav ul li {
   opacity: 0;
   will-change: opacity;
 }
-.dropdown:hover .dropdown__title, .dropdown:focus-within .dropdown__title {
-  border-top-color: pink;
+.dropdown:hover .dropdown__title,
+.dropdown:focus-within .dropdown__title {
+  border-top-color: var(--cippus-marigold);
 }
-.dropdown:hover .dropdown__menu, .dropdown:focus-within .dropdown__menu {
+.dropdown:hover .dropdown__menu,
+.dropdown:focus-within .dropdown__menu {
   opacity: 1;
   transform: rotateX(0) translateX(-50%);
   visibility: visible;
 }
-.dropdown:hover .dropdown__menu a, .dropdown:focus-within .dropdown__menu a {
+.dropdown:hover .dropdown__menu a,
+.dropdown:focus-within .dropdown__menu a {
   opacity: 1;
 }
-.dropdown:hover:after, .dropdown:focus-within:after {
+.dropdown:hover:after,
+.dropdown:focus-within:after {
   opacity: 1;
 }
-
-/* body {
-  font-family: "Baloo 2", sans-serif;
-  min-height: 100vh;
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-} */
-
-/* header,
-footer {
-  display: grid;
-  place-items: center;
-} */
-
-/* header {
-  background-image: url(https://images.unsplash.com/photo-1582232655383-0826ba4f1347?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=800&fit=max&ixid=eyJhcHBfaWQiOjE0NTg5fQ);
-  background-size: cover;
-  background-position: center bottom;
-  background-repeat: no-repeat;
-  box-shadow: inset 100vw 100vh rgba(102, 51, 153, 0.6);
-  min-height: 40vh;
-  color: #fff;
-} */
 
 .navbar-link a:hover,
-a:focus,
-a:active {
+.navbar-link a:focus {
   text-decoration: none;
-  font-family: FiraSansRegular, sans-serif;
-  
-} 
+}
 
 .button-text {
   text-decoration: none;
   font-family: FiraSansRegular, sans-serif;
   color: white !important;
-} 
+}
 
-/* this part adds an icon after external links, using FontAwesome*/
-a[href^="http://"]:after, a[href^="https://"]:after {
+/* this part adds an icon after external links, using FontAwesome */
+a[href^="http://"]:after,
+a[href^="https://"]:after {
   content: "\f08e";
   font-family: FontAwesome;
   font-weight: normal;
@@ -491,15 +407,7 @@ a[href^="http://"]:after, a[href^="https://"]:after {
   padding-left: 3px;
 }
 
-/* Step 1: Common Properties for Fontawesome
-These styles are required to make icons render reliably */
-.icon::before {
-  display: inline-block;
-  text-rendering: auto;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Step 1: Common Properties: All required to make icons render reliably - we did this above but it's included here for the full demo */
+/* Step 1: Common Properties for Fontawesome */
 .icon::before {
   display: inline-block;
   text-rendering: auto;
@@ -507,9 +415,6 @@ These styles are required to make icons render reliably */
 }
 
 /* Step 2: Reference Individual Icons */
-/* Note: Make sure to include the correct weight and Unicode value for the icon */
-
-/* here's an individual icon rule for the fa-user icon in the solid style which will show up next to any element with the "document" class */  
 .document::before {
   font-family: FontAwesome;
   content: "\f15c";
@@ -518,6 +423,3 @@ These styles are required to make icons render reliably */
   display: inline-block;
   text-decoration: none;
 }
-
-
-

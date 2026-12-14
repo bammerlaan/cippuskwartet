@@ -3,7 +3,7 @@ relatedPosts:
   nl: "Gerelateerde posts"
 differentLanguage:
   en: "Read this page in a different language"
-  es: "Lees deze pagina in een andere taal"
+  nl: "Lees deze pagina in een andere taal"
 bioNav:
   en: "about&shy;"
   nl: "o&shy;ver"
@@ -26,8 +26,8 @@ tarievenVoorwaardenNav:
   en: "Terms &amp; Con&shy;di&shy;tions"
   nl: "Ta&shy;rie&shy;ven &amp; Voor&shy;waar&shy;den"
 footerText:
-  en: 'Built with <a href="https://jekyllrb.com/" class="link silver hover-blue pv1">Jekyll<a> and <a href="https://tachyons.io/" class="link silver hover-blue v1">Tachyons</a>. Hosted on <a href="https://pages.github.com/" class="link silver hover-blue pv1">Github Pages</a>.'
-  nl: 'Gemaakt met <a href="https://jekyllrb.com/" class="link silver hover-blue pv1">Jekyll</a> en <a href="https://tachyons.io/" class="link silver hover-blue v1">Tachyons</a>. Gehost op <a href="https://pages.github.com/" class="link silver hover-blue pv1">Github Pages</a>.'
+  en: 'Built with <a href="https://jekyllrb.com/" class="link silver pv1">Jekyll</a> and <a href="https://tachyons.io/" class="link silver pv1">Tachyons</a>. Hosted on <a href="https://pages.github.com/" class="link silver pv1">Github Pages</a>.'
+  nl: 'Gemaakt met <a href="https://jekyllrb.com/" class="link silver pv1">Jekyll</a> en <a href="https://tachyons.io/" class="link silver pv1">Tachyons</a>. Gehost op <a href="https://pages.github.com/" class="link silver pv1">Github Pages</a>.'
 blogSignoff:
   en: "Until next time,"
   nl: "Tot de volgende keer,"

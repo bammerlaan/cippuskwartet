@@ -1,0 +1,59 @@
+{% assign is_post = page.date %}
+<!doctype html>
+<html lang="{{ page.lang | default: 'nl' }}">
+
+<head>
+  {% if page.title %}
+  <meta content='{{ page.title }} - {{ site.title }}' name='title' />
+  <meta content='{{ page.title }} - {{ site.title }}' property='og:title' />
+  <title>{{ page.title }} - {{ site.title }}</title>
+  {% else %}
+  <meta content='{{ site.title }}' name='title' />
+  <meta content='{{ site.title }}' property='og:title' />
+  <title>{{ site.title }}</title>
+  {% endif %}
+  {% include head.html %}
+</head>
+
+<body class="lh-copy near-white pa0 f6 bg-black">
+  {% include navbar.html %}
+  <div class="tc w-100 mt0 mb0 center bn {{ page.bgcolour | default: 'bg-black' }}">
+
+    <!-- Hero / Navbar -->
+    <div class="cover bg-center {{ page.bgphotovertsize }}"
+         style="{% if page.bgphoto %}background-image: url({{ page.bgphoto }});{% endif %}">
+
+      {% if page.bgphoto or page.bgphototext %}
+      <div class="dt {{ page.phototexthoralign | default: 'center' }} pv4"
+           style="{% if page.bgphoto %}height: 90%;{% endif %}">
+        <h1 class="{{ page.phototextonoroff | default: 'dtc' }} w-100 f1 f-headline-l fw2 {{ page.bgphototextcolor }} white {{ page.phototextveralign }}">
+          {{ page.bgphototext }}
+        </h1>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Main content -->
+    <main class="tl f5 lh-copy near-white relative overflow-hidden pv4">
+      <a name="top"></a>
+
+      {% if page.date %}
+      <div class="mw7 center ph3 mb3">
+        <div class="fw600 light-silver">{{ page.date | date_to_string }}</div>
+      </div>
+      {% endif %}
+
+      <div class="markdown-body mw7 center ph3">
+        {{ content }}
+      </div>
+
+      {% if is_post %}{% include signoff.html %}{% endif %}
+    </main>
+
+    {% if is_post %}{% include pagination.html %}{% endif %}
+  </div>
+
+  {% include footer.html %}
+</body>
+
+</html>

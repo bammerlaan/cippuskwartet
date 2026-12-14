@@ -7,13 +7,13 @@ lang-ref: about
 
 # Over het Cippuskwartet
 
-Wij zijn het **Cippuskwartet**: een nieuw opgericht klassiek zangkwartet, bestaande uit vier gedreven professionele zangers. We hebben elkaar ontmoet en zijn opgeleid aan de Master Ensemblezang van het Koninklijk Conservatorium Den Haag. Tegenwoordig zijn we individueel te horen bij gezelschappen als het Nederlands Kamerkoor en De Nationale Opera, maar als kwartet delen we graag onze passie voor écht kleinschalige ensemblezang met een groter publiek.
+Wij zijn het **Cippuskwartet**: een nieuw opgericht klassiek zangkwartet met twee Engelse en twee Nederlandse zangers (**Phoebe Kirrage**, **Emma Nelson**, **Dierick Aartsen** en **Sebastiaan Ammerlaan**). Een deel van ons vond elkaar via NKK NXT (Nederlands Kamerkoor) en we delen roots in de Nederlandse conservatoriumwereld van Utrecht en Rotterdam tot Den Haag en Amsterdam. Ook zijn we allen actief in ensembles als Consensus Vocalis en de opera- en koorpraktijk. Inmiddels wonen we verspreid over de vier grootste steden van Nederland, en bij Cippus delen we onze passie voor ècht kleinschalige ensemblezang met een groter publiek.
 
 ## De zangers
 
 Meer weten over ons afzonderlijk? Klik op een naam om naar de eigen website te gaan:
 
-* **Sopraan:** [Phoebe Kirrage](https://consensusvocalis.nl/zangers/phoebe-kirrage/)
+* **Sopraan:** [Phoebe Kirrage](https://phoebekirragesoprano.squarespace.com/) 
 * **Mezzosopraan:** [Emma Nelson](https://emmanelson.com/)
-* **Tenor:** Dierick Aartsen
-* **Bariton:** [Sebastiaan Ammerlaan](https://bammerlaan.nl/)
+* **Tenor:** 
+* **Bariton:** [Sebastiaan Ammerlaan](https://bammerlaan.nl/) 
