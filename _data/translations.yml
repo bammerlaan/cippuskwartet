@@ -1,0 +1,63 @@
+relatedPosts:
+  en: "Related posts"
+  nl: "Gerelateerde posts"
+differentLanguage:
+  en: "Read this page in a different language"
+  es: "Lees deze pagina in een andere taal"
+bioNav:
+  en: "about&shy;"
+  nl: "o&shy;ver"
+agendaNav:
+  en: "shows"
+  nl: "shows"
+contactNav:
+  en: "con&shy;tact"
+  nl: "con&shy;tact"
+enmNav:
+  en: "En&shy;sem&shy;ble for New Mu&shy;sic"
+  nl: "En&shy;sem&shy;ble Nieu&shy;we Mu&shy;ziek"
+ensemblesNav:
+  en: "En&shy;sem&shy;bles"
+  nl: "En&shy;sem&shy;bles"
+zanglesNav:
+  en: "Sing&shy;ing les&shy;sons"
+  nl: "Zang&shy;les"
+tarievenVoorwaardenNav:
+  en: "Terms &amp; Con&shy;di&shy;tions"
+  nl: "Ta&shy;rie&shy;ven &amp; Voor&shy;waar&shy;den"
+footerText:
+  en: 'Built with <a href="https://jekyllrb.com/" class="link silver hover-blue pv1">Jekyll<a> and <a href="https://tachyons.io/" class="link silver hover-blue v1">Tachyons</a>. Hosted on <a href="https://pages.github.com/" class="link silver hover-blue pv1">Github Pages</a>.'
+  nl: 'Gemaakt met <a href="https://jekyllrb.com/" class="link silver hover-blue pv1">Jekyll</a> en <a href="https://tachyons.io/" class="link silver hover-blue v1">Tachyons</a>. Gehost op <a href="https://pages.github.com/" class="link silver hover-blue pv1">Github Pages</a>.'
+blogSignoff:
+  en: "Until next time,"
+  nl: "Tot de volgende keer,"
+commentsHeader:
+  en: "Comments"
+  nl: "Reacties"
+commentsName:
+  en: "Name"
+  nl: "Naam"
+commentsEmail:
+  en: "Email"
+  nl: "E-mailadres"
+commentsMessage:
+  en: "Comment"
+  nl: "Plaats een reactie..."
+commentsSubmit:
+  en: "Send"
+  nl: "Versturen"
+commentsConfirm:
+  en: "Press OK to send your comment. It will be published after it has been approved."
+  nl: "Druk op OK om je reactie te versturen. Na controle door de redactie wordt je reactie op de site gepubliceerd."
+homepagePressBlurb:
+  en: "may well be called a new textbook example of a show that is hybridly interesting"
+  nl: "mag wel een nieuw schoolvoorbeeld heten van een voorstelling die hybride interessant is"
+cippuskwartet:
+  en: Cippus Quartet
+  nl: Cippuskwartet 
+tekst:
+  en: text
+  nl: tekst
+rightsReserved:
+  en: All rights reserved
+  nl: Alle rechten voorbehouden

@@ -1,0 +1,62 @@
+<nav class="z-max dt w-100 border-box ph0 ph4-m ph5-l bg-black-30" aria-label="Main Navigation">
+  <div class="dtc v-mid w-90-l w-80 tr">
+    <ul class="ph0">
+
+      <li class="dn dib-m dib-l link f5 f5-l mr1 mr4-m mr4-l">
+        {% if page.lang == 'nl' %}
+        <a class="link white hover-cippus-marigold" style="font-variant: small-caps;" href="{{ site.url }}">
+          home
+        </a>
+        {% else %}
+        <a class="link white hover-cippus-marigold" style="font-variant: small-caps;" href="{{ site.url }}/{{ page.lang }}">
+          home
+        </a>
+        {% endif %}
+      </li>
+
+      <li class="link f5 f5-l dib mr2 mr4-m mr4-l">
+        <a href="/{{page.lang}}/cippus" class="navbar-link link white hover-cippus-marigold" style="font-variant: small-caps;">
+          {{ site.data.translations['bioNav'][page.lang] }}
+        </a>
+      </li>
+
+      <li class="link f5 f5-l dib mr2 mr4-m mr4-l">
+        <a href="https://makertube.net/c/cippuskwartet" class="navbar-link link white hover-cippus-marigold" style="font-variant: small-caps;">media</a>
+      </li>
+
+      <li class="link f5 f5-l dib mr2 mr4-m mr4-l">
+        <a href="/{{page.lang}}/concertagenda" class="navbar-link link white hover-cippus-marigold" style="font-variant: small-caps;">{{ site.data.translations['agendaNav'][page.lang] }}</a>
+      </li>
+
+      <li class="navbar-link f5 f5-l dib mr2 mr4-m mr4-l">
+        <a href="https://bammerlaan.nl/nl/contact/" class="link white hover-cippus-marigold navbar-link" style="font-variant: small-caps;">{{ site.data.translations['contactNav'][page.lang] }}</a>
+      </li>
+
+      <li class="dropdown link dark-gray f5 f5-l dib mr2 mr4-m mr4-l">
+        <button type="button" class="dropdown__title dib link white hover-cippus-marigold" aria-expanded="false" style="font-variant: small-caps;"
+          aria-controls="lang-dropdown">
+          🌐
+        </button>
+        {% if page.layout != 'tagpage' %}
+          {% if page.layout != 'index' %}
+            {% assign posts=site.posts | where:"lang-ref", page.lang-ref | sort: 'lang' %}
+            {% if posts.size == 0 %}
+              {% assign posts=site.pages | where:"lang-ref", page.lang-ref | sort: 'lang' %}
+            {% endif %}
+            {% if posts.size > 1 %}
+            <ul class="dropdown__menu bg-black-30 tc" id="lang-dropdown">
+              {% for post in posts %}
+              <li><a title="{{ site.data.translations['viewIn'][page.lang] }} {{ site.data.languages[post.lang].label }}"
+                class="{{post.lang}} no-underline white hover-cippus-marigold" style="font-variant: small-caps;" href="{{ site.base-url }}{{ post.url }}">{{
+                site.data.languages[post.lang].icon }} {{ site.data.languages[post.lang].label }}
+              </a></li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          {% endif %}
+        {% endif %}
+      </li>
+
+    </ul>
+  </div>
+</nav>

@@ -1,0 +1,19 @@
+---
+title: Blog
+lang: nl
+lang-ref: blog
+bgphoto: /images/LindeDorenbos/210625_NKKNXT_Bloom_LindeDorenbos-0429.jpg
+bgphotovertsize: vh-50 # vh-0 vh-25, -50, -75 or -100
+phototexthoralign: mr-auto # Align right: ml-auto. Center: center. Align left: mr-auto 
+phototextveralign: v-btm # Align top: v-top. Middle: v-mid. Align bottom: b-btm 
+bgphototext: Blog
+phototextonoroff: dtc # Show text: dtc Don't show: dn
+bgcolour: bg-immix-ultimategray
+---
+	<h1>{{ page.title }}</h1>
+	<ul class="posts">
+
+	  {% for post in site.posts %}
+	    <li><span>{{ post.date | date_to_string }}</span> » <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
+	  {% endfor %}
+	</ul>
