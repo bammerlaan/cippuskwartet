@@ -15,5 +15,5 @@ Meer weten over ons afzonderlijk? Klik op een naam om naar de eigen website te g
 
 * **Sopraan:** [Phoebe Kirrage](https://phoebekirragesoprano.squarespace.com/) 
 * **Mezzosopraan:** [Emma Nelson](https://emmanelson.com/)
-* **Tenor:** 
+* **Tenor:** Dierick Aartsen
 * **Bariton:** [Sebastiaan Ammerlaan](https://bammerlaan.nl/) 
