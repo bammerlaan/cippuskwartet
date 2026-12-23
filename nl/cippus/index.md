@@ -7,7 +7,7 @@ lang-ref: about
 
 # Over het Cippuskwartet
 
-Niet voor niks bestaat een strijkkwartet uit twee violen, een altviool en een cello: samen bestrijken zij praktisch het volledig voor mensen hoorbare spectrum aan noten. Het **zangkwartet**—een sopraan, alt, tenor en bas—bekleedt binnen de zang dezelfde functie. Toch is die bezetting tegenwoordig nog maar weinig op topniveau te bewonderen. 
+Niet voor niks bestaat een strijkkwartet uit twee violen, een altviool en een cello: samen vullen zij bijna het volledige voor mensen hoorbare spectrum aan noten. Het **zangkwartet**—een sopraan, alt, tenor en bas—bekleedt binnen de zang dezelfde functie. Toch is die bezetting tegenwoordig nog maar weinig op topniveau te bewonderen. 
 
 Wij zijn het **Cippuskwartet**: een nieuw opgericht klassiek zangkwartet met twee Engelse en twee Nederlandse zangers (**Phoebe Kirrage**, **Emma Nelson**, **Dierick Aartsen** en **Sebastiaan Ammerlaan**). Een deel van ons vond elkaar via NKK NXT (Nederlands Kamerkoor) en we delen roots in de Nederlandse conservatoriumwereld van Utrecht en Rotterdam tot Den Haag en Amsterdam. Ook zijn we allen actief in de Nederlandse koor- en operawereld (waaronder ensembles als De Nationale Opera, het Nederlands Kamerkoor en Consensus Vocalis). Inmiddels wonen we verspreid over de vier grootste steden van Nederland, en bij Cippus delen we onze passie voor echt kleinschalige ensemblezang met een groter publiek.
 
